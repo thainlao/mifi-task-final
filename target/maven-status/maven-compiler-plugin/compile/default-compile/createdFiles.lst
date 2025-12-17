@@ -1,0 +1,16 @@
+com\heroes\interfaces\IPathFinder.class
+com\heroes\models\Army.class
+com\heroes\Main.class
+com\heroes\interfaces\ITargetSelector.class
+com\heroes\interfaces\IArmyGenerator.class
+com\heroes\models\Unit.class
+com\heroes\algorithms\PathFinder.class
+com\heroes\models\Position.class
+com\heroes\algorithms\BattleSimulator.class
+com\heroes\algorithms\TargetSelector.class
+com\heroes\models\UnitType.class
+com\heroes\algorithms\ArmyGenerator$UnitTypeInfo.class
+com\heroes\interfaces\IBattleSimulator$BattleResult.class
+com\heroes\algorithms\ArmyGenerator.class
+com\heroes\algorithms\PathFinder$Node.class
+com\heroes\interfaces\IBattleSimulator.class
